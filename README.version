@@ -1,0 +1,4 @@
+URL: https://git.llvm.org/git/lld.git/
+Version: Rolling from upstream + cherry-picks
+BugComponent: 117395
+Owners: srhines, android-llvm-dev
