@@ -352,8 +352,7 @@ struct ElfSym {
   static Defined *MipsGpDisp;
   static Defined *MipsLocalGp;
 
-  // __rel{,a}_iplt_{start,end} symbols.
-  static Defined *RelaIpltStart;
+  // __rela_iplt_end or __rel_iplt_end
   static Defined *RelaIpltEnd;
 };
 
